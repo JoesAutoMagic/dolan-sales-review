@@ -1,0 +1,133 @@
+store,category,month,sold_2025,sold_2026,monthly_difference,running_difference
+All five stores,used,Jan,491,632,141,141
+All five stores,used,Feb,505,648,143,284
+All five stores,used,Mar,681,758,77,361
+All five stores,used,Apr,521,654,133,494
+All five stores,used,May,559,693,134,628
+All five stores,used,Jun,515,617,102,730
+All five stores,used,Jul,554,647,93,823
+All five stores,used,Aug,605,696,91,914
+All five stores,used,Sep,612,592,-20,894
+All five stores,used,Oct,626,593,-33,861
+All five stores,used,Nov,564,491,-73,788
+All five stores,new,Jan,453,478,25,25
+All five stores,new,Feb,416,399,-17,8
+All five stores,new,Mar,561,645,84,92
+All five stores,new,Apr,502,514,12,104
+All five stores,new,May,504,556,52,156
+All five stores,new,Jun,461,503,42,198
+All five stores,new,Jul,563,610,47,245
+All five stores,new,Aug,562,548,-14,231
+All five stores,new,Sep,533,598,65,296
+All five stores,new,Oct,562,603,41,337
+All five stores,new,Nov,496,538,42,379
+Toyota,used,Jan,232,291,59,59
+Toyota,used,Feb,252,318,66,125
+Toyota,used,Mar,305,364,59,184
+Toyota,used,Apr,251,289,38,222
+Toyota,used,May,260,333,73,295
+Toyota,used,Jun,249,290,41,336
+Toyota,used,Jul,263,311,48,384
+Toyota,used,Aug,286,314,28,412
+Toyota,used,Sep,275,270,-5,407
+Toyota,used,Oct,270,293,23,430
+Toyota,used,Nov,271,248,-23,407
+Toyota,new,Jan,216,226,10,10
+Toyota,new,Feb,206,180,-26,-16
+Toyota,new,Mar,266,315,49,33
+Toyota,new,Apr,236,249,13,46
+Toyota,new,May,259,248,-11,35
+Toyota,new,Jun,209,248,39,74
+Toyota,new,Jul,285,274,-11,63
+Toyota,new,Aug,259,251,-8,55
+Toyota,new,Sep,290,279,-11,44
+Toyota,new,Oct,279,289,10,54
+Toyota,new,Nov,271,274,3,57
+Mazda Kia,used,Jan,36,65,29,29
+Mazda Kia,used,Feb,37,61,24,53
+Mazda Kia,used,Mar,60,71,11,64
+Mazda Kia,used,Apr,44,64,20,84
+Mazda Kia,used,May,51,59,8,92
+Mazda Kia,used,Jun,47,62,15,107
+Mazda Kia,used,Jul,50,55,5,112
+Mazda Kia,used,Aug,54,75,21,133
+Mazda Kia,used,Sep,57,66,9,142
+Mazda Kia,used,Oct,55,70,15,157
+Mazda Kia,used,Nov,58,52,-6,151
+Mazda Kia,new,Jan,113,84,-29,-29
+Mazda Kia,new,Feb,105,106,1,-28
+Mazda Kia,new,Mar,139,137,-2,-30
+Mazda Kia,new,Apr,114,122,8,-22
+Mazda Kia,new,May,105,132,27,5
+Mazda Kia,new,Jun,121,103,-18,-13
+Mazda Kia,new,Jul,111,132,21,8
+Mazda Kia,new,Aug,154,142,-12,-4
+Mazda Kia,new,Sep,98,153,55,51
+Mazda Kia,new,Oct,103,140,37,88
+Mazda Kia,new,Nov,91,107,16,104
+Lexus,used,Jan,69,94,25,25
+Lexus,used,Feb,76,83,7,32
+Lexus,used,Mar,120,103,-17,15
+Lexus,used,Apr,75,87,12,27
+Lexus,used,May,88,89,1,28
+Lexus,used,Jun,68,76,8,36
+Lexus,used,Jul,86,85,-1,35
+Lexus,used,Aug,106,94,-12,23
+Lexus,used,Sep,84,68,-16,7
+Lexus,used,Oct,98,69,-29,-22
+Lexus,used,Nov,75,49,-26,-48
+Lexus,new,Jan,66,98,32,32
+Lexus,new,Feb,52,69,17,49
+Lexus,new,Mar,94,93,-1,48
+Lexus,new,Apr,80,79,-1,47
+Lexus,new,May,74,95,21,68
+Lexus,new,Jun,59,80,21,89
+Lexus,new,Jul,97,117,20,109
+Lexus,new,Aug,75,92,17,126
+Lexus,new,Sep,66,94,28,154
+Lexus,new,Oct,91,119,28,182
+Lexus,new,Nov,54,91,37,219
+Dodge Ram Fiat,used,Jan,66,102,36,36
+Dodge Ram Fiat,used,Feb,77,104,27,63
+Dodge Ram Fiat,used,Mar,111,93,-18,45
+Dodge Ram Fiat,used,Apr,78,103,25,70
+Dodge Ram Fiat,used,May,86,99,13,83
+Dodge Ram Fiat,used,Jun,88,88,0,83
+Dodge Ram Fiat,used,Jul,80,91,11,94
+Dodge Ram Fiat,used,Aug,93,116,23,117
+Dodge Ram Fiat,used,Sep,111,82,-29,88
+Dodge Ram Fiat,used,Oct,113,83,-30,58
+Dodge Ram Fiat,used,Nov,85,61,-24,34
+Dodge Ram Fiat,new,Jan,39,40,1,1
+Dodge Ram Fiat,new,Feb,28,28,0,1
+Dodge Ram Fiat,new,Mar,33,56,23,24
+Dodge Ram Fiat,new,Apr,43,42,-1,23
+Dodge Ram Fiat,new,May,45,55,10,33
+Dodge Ram Fiat,new,Jun,44,43,-1,32
+Dodge Ram Fiat,new,Jul,47,51,4,36
+Dodge Ram Fiat,new,Aug,47,43,-4,32
+Dodge Ram Fiat,new,Sep,47,46,-1,31
+Dodge Ram Fiat,new,Oct,59,28,-31,0
+Dodge Ram Fiat,new,Nov,61,42,-19,-19
+Fernley CDJR,used,Jan,88,80,-8,-8
+Fernley CDJR,used,Feb,63,82,19,11
+Fernley CDJR,used,Mar,85,127,42,53
+Fernley CDJR,used,Apr,73,111,38,91
+Fernley CDJR,used,May,74,113,39,130
+Fernley CDJR,used,Jun,63,101,38,168
+Fernley CDJR,used,Jul,75,105,30,198
+Fernley CDJR,used,Aug,66,97,31,229
+Fernley CDJR,used,Sep,85,106,21,250
+Fernley CDJR,used,Oct,90,78,-12,238
+Fernley CDJR,used,Nov,75,81,6,244
+Fernley CDJR,new,Jan,19,30,11,11
+Fernley CDJR,new,Feb,25,16,-9,2
+Fernley CDJR,new,Mar,29,44,15,17
+Fernley CDJR,new,Apr,29,22,-7,10
+Fernley CDJR,new,May,21,26,5,15
+Fernley CDJR,new,Jun,28,29,1,16
+Fernley CDJR,new,Jul,23,36,13,29
+Fernley CDJR,new,Aug,27,20,-7,22
+Fernley CDJR,new,Sep,32,26,-6,16
+Fernley CDJR,new,Oct,30,27,-3,13
+Fernley CDJR,new,Nov,19,24,5,18
